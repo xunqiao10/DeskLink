@@ -1,0 +1,6 @@
+{
+  "version": "1.2.0",
+  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.2.0/DeskLink-Setup-v1.2.0.exe",
+  "sha256": "dac6baed3fd80678c88c84f3ada207e74beda45ae647ebbc4f4cadd54d3e3be3",
+  "notes": "修复双光标分离与掉帧问题（0ms 硬件单光标），新增在线检查更新、自动静默升级与 P2P 推送升级被控端功能。"
+}
