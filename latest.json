@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2",
-  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.2.2/DeskLink-Setup-v1.2.2.exe",
-  "sha256": "77edb85882c90ac8c17279eaff34f0ca06f69f092bb15a8a42d419e23aa20d38",
-  "notes": "修复远程黑屏、切图/闪图时的光标拖影及多项音画与键鼠不同步问题；新增独立剪贴板通道、黑屏自动恢复与 VP8 协商兜底。"
+  "version": "1.2.3",
+  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.2.3/DeskLink-Setup-v1.2.3.exe",
+  "sha256": "e1f3009252ca82f08ed109e744a1d2f3da0655b087825a53addcbfaf8aa368ea",
+  "notes": "根治远程光标掠过图片/放大镜等自定义光标时的延迟与拖影：新增进程内采集端光标抑制钩子、4ms 原生自定义光标位图监听与 11 字节快速光标二进制通道，实现系统光标与自定义光标本地 0ms 跟手渲染。"
 }
