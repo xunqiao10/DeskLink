@@ -1,6 +1,6 @@
 {
-  "version": "1.2.7",
-  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.2.7/DeskLink-Setup-v1.2.7.exe",
-  "sha256": "5829e53137bd5b41057401dcf5f55148f5a7c0e4a2f1d075ae49ae8cfcce0ce6",
-  "notes": "新增 Windows 锁屏远控服务与安全桌面代理，控制、观看和文件模式接入锁屏场景，普通及管理员权限客户端均可使用已安装服务。首次启用需在被控电脑确认管理员授权。修复提权超时、单实例交接和失败无反馈。已通过八项回归测试与模拟锁屏画面 WebRTC 测试，真实锁屏密码解锁流程仍需现场验证。"
+  "version": "1.2.8",
+  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.2.8/DeskLink-Setup-v1.2.8.exe",
+  "sha256": "22d5bbdf28fee59b3795c10c4125ea4424dc3e8bd5e29848ac23fce51ae3b9a8",
+  "notes": "修复 Windows 锁屏远控黑屏。安全桌面代理跳过同名桌面的重复 SetThreadDesktop，控制、观看和文件模式均可在锁屏状态建立连接。已现场验证锁屏壁纸、PIN 输入界面、1920×1200 H.264 视频流和控制通道。npm run test:secure-desktop 九项回归测试通过。"
 }
