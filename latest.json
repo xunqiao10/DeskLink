@@ -1,6 +1,6 @@
 {
-  "version": "1.2.6",
-  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.2.6/DeskLink-Setup-v1.2.6.exe",
-  "sha256": "ea71e59f6b6d4fb78c363e4b5d354fc904135b17c6036255449eb9171416114b",
-  "notes": "修复 Windows 锁屏后解锁时远程画面可能继续黑屏的问题，解锁后自动重建屏幕采集流并恢复黑屏自愈。Win+L 锁屏期间受 Windows 安全桌面保护。"
+  "version": "1.2.7",
+  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.2.7/DeskLink-Setup-v1.2.7.exe",
+  "sha256": "5829e53137bd5b41057401dcf5f55148f5a7c0e4a2f1d075ae49ae8cfcce0ce6",
+  "notes": "新增 Windows 锁屏远控服务与安全桌面代理，控制、观看和文件模式接入锁屏场景，普通及管理员权限客户端均可使用已安装服务。首次启用需在被控电脑确认管理员授权。修复提权超时、单实例交接和失败无反馈。已通过八项回归测试与模拟锁屏画面 WebRTC 测试，真实锁屏密码解锁流程仍需现场验证。"
 }
