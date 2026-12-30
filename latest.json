@@ -1,6 +1,6 @@
 {
-  "version": "1.2.3",
-  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.2.3/DeskLink-Setup-v1.2.3.exe",
-  "sha256": "e1f3009252ca82f08ed109e744a1d2f3da0655b087825a53addcbfaf8aa368ea",
-  "notes": "根治远程光标掠过图片/放大镜等自定义光标时的延迟与拖影：新增进程内采集端光标抑制钩子、4ms 原生自定义光标位图监听与 11 字节快速光标二进制通道，实现系统光标与自定义光标本地 0ms 跟手渲染。"
+  "version": "1.2.5",
+  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.2.5/DeskLink-Setup-v1.2.5.exe",
+  "sha256": "9eec2af238e2f9ef98831fc651aabca4d02f25aacd58753058d500b8c807aad3",
+  "notes": "修复远控窗口按 Alt+Tab/Win 等系统快捷键切换的是本机而非被控端的问题（新增 WH_KEYBOARD_LL 低级钩子与“操作”菜单开关）；在线更新升级为多镜像并发竞速 + HTTP 206 断点自动切换，内置 7 组加速镜像与 jsDelivr 兜底并显示下载速度与线路。"
 }
