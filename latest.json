@@ -1,6 +1,6 @@
 {
-  "version": "1.2.8",
-  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.2.8/DeskLink-Setup-v1.2.8.exe",
-  "sha256": "22d5bbdf28fee59b3795c10c4125ea4424dc3e8bd5e29848ac23fce51ae3b9a8",
-  "notes": "修复 Windows 锁屏远控黑屏。安全桌面代理跳过同名桌面的重复 SetThreadDesktop，控制、观看和文件模式均可在锁屏状态建立连接。已现场验证锁屏壁纸、PIN 输入界面、1920×1200 H.264 视频流和控制通道。npm run test:secure-desktop 九项回归测试通过。"
+  "version": "1.2.9",
+  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.2.9/DeskLink-Setup-v1.2.9.exe",
+  "sha256": "84f04d50320ee9eb8d4686d6f4a81d633a16baebf94f7c450f71e99b54a2737d",
+  "notes": "修复锁屏时鼠标指针消失。点击远程画面时恢复键盘焦点和捕获，切回窗口及锁屏状态变化时重新同步捕获。已在真实锁屏状态验证 PIN 数字输入与密码登录框的字母输入。十二项回归测试和完整冒烟测试通过。"
 }
