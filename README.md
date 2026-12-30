@@ -4,9 +4,9 @@ qiaoxun · **DeskLink** 高帧率远程控制软件官方安装包与在线更�
 
 ## 最新版本
 
-- **版本**：`v1.2.2`
-- **安装包**：在右侧 [Releases](https://github.com/xunqiao10/DeskLink/releases/latest) 下载 `DeskLink-Setup-v1.2.2.exe`
-- **SHA-256**：`77edb85882c90ac8c17279eaff34f0ca06f69f092bb15a8a42d419e23aa20d38`
+- **版本**：`v1.2.3`
+- **安装包**：在右侧 [Releases](https://github.com/xunqiao10/DeskLink/releases/latest) 下载 `DeskLink-Setup-v1.2.3.exe`
+- **SHA-256**：`e1f3009252ca82f08ed109e744a1d2f3da0655b087825a53addcbfaf8aa368ea`
 
 ## 在线自动更新
 
