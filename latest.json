@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.5.0/DeskLink-Setup-v1.5.0.exe",
-  "sha256": "ca0b6a1da7ccda0faba0fa2c3a26972e467302afc5f2d91b21b4dc9bfe990296",
-  "notes": "修复双向文件传输和嵌套远控 Unicode 输入。两端升级并启用剪贴板同步后，可在未锁屏的控制会话中使用 Ctrl+C 和 Ctrl+V 双向复制文件。新增“操作 → 输入文字”。Windows x64 安装包缩至 78.56 MiB，比 v1.4.0 小 27.5%。"
+  "version": "1.6.0",
+  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.6.0/DeskLink-Setup-v1.6.0.exe",
+  "sha256": "afc2cb3770abb8a56d16961085bdb4f3820c2b33596a9bc6360b884a4dbc12ff",
+  "notes": "增加远程画面双向文件拖放，需要两端升级并启用文件剪贴板同步。Win+L 在已安装新版服务且聚焦控制会话时转发到被控端。视频确认解耦，本机延迟确认回环由16.5提升至58.1 FPS。安装包76.51 MiB，升级清理历史调试文件与未使用语言包。"
 }
