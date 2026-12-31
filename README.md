@@ -1,35 +1,43 @@
 # DeskLink Releases
 
-qiaoxun · **DeskLink** 高帧率远程控制软件官方安装包与在线更新源（本仓库仅用于发布安装包与更新清单，不包含源码）。
+qiaoxun · **DeskLink** 高帧率远程控制软件官方安装包与在线更新源。本仓库仅用于发布安装包、说明与更新清单。
 
-## 最新版本
+## Windows x64 最新版
 
-- **版本** `v1.4.0`
-- **安装包** 在右侧 [Releases](https://github.com/xunqiao10/DeskLink/releases/latest) 下载 `DeskLink-Setup-v1.4.0.exe`
-- **SHA-256** `6e3a32b5933d110293989af1a903197456bb99c8a8a5d80284c180040fac08fd`
+[下载 DeskLink v1.5.0 安装包](https://github.com/xunqiao10/DeskLink/releases/download/v1.5.0/DeskLink-Setup-v1.5.0.exe) · [发布记录](https://github.com/xunqiao10/DeskLink/releases/latest)
 
-## v1.4.0 Rust 核心迁移
+安装包共 82,378,848 字节，约 78.56 MiB，比 v1.4.0 小 27.5%。安装器通过 Rust 调用 Windows LZMS 分块压缩。在支持的本地 NTFS 磁盘上，安装程序还会用 XPRESS4K 减少运行文件占用。
 
-普通桌面键鼠输入已接入 Rust SendInput。新客户端自动协商 Rust DXGI 桌面采集、D3D11 缩放与 NV12 转换、Media Foundation 硬件 H.264 编码，通过加密 WebRTC 会话发送，并在主控使用 GPU 解码生成视频轨道。支持画质与帧率切换、关键帧请求、丢帧恢复和媒体故障回退。
+SHA-256 为 `ca0b6a1da7ccda0faba0fa2c3a26972e467302afc5f2d91b21b4dc9bfe990296`。
 
-安装包为 113,624,460 字节，约 108.36 MiB。主控与被控端均升级到本版后可协商 Rust 视频。旧客户端使用兼容视频链路。音频、WebRTC、信令、文件与安全桌面服务继续使用现有实现。
+## 文件互传与剪贴板
+
+请两端都升级到 v1.5.0，在设置中打开“文字、图片与文件剪贴板同步”，再连接远程桌面。
+
+- **本机到远端**　在本机资源管理器选择文件并按 `Ctrl+C`，单击远端目标文件夹或桌面，再按 `Ctrl+V`。传输期间保持目标窗口不变。
+- **远端到本机**　在远端选中文件按 `Ctrl+C`。等到“已复制”提示后，切回本机文件夹按 `Ctrl+V`。
+- 也可从远控窗口的“操作”菜单选择复制或粘贴。收到的文件先保存在接收目录。如果剪贴板或目标窗口发生变化，可从“文件 → 打开接收目录”找到它们。
+- 文件剪贴板限未锁屏的控制会话，每次最多 64 个本地普通文件。暂不支持文件夹和网络路径。仅观看模式禁用文件操作。
+- 在“文件”面板选择本机和远端目录，可同时上传和下载。新版两端确认接收字节数与 SHA-256 后才报告成功。接收同名文件时保留原文件。
+
+## 嵌套远控输入
+
+使用另一款远控软件连接本机，再通过 DeskLink 操作其他电脑时，先点一下目标输入框。v1.5.0 修复了部分外层键盘发送 Unicode、表情和文字粘贴时丢字的问题。还可通过“操作 → 输入文字…”用本机输入法编辑后发送。此编辑框显示明文，请勿输入密码。
+
+## 视频与兼容性
+
+普通桌面键鼠使用 Rust SendInput。支持的电脑自动协商 Rust DXGI 桌面采集、D3D11 缩放、NV12 转换和 Media Foundation 硬件 H.264 编码。主控通过 WebCodecs 解码。支持画质与帧率切换、关键帧请求、丢帧恢复和媒体故障回退。旧版客户端保留兼容视频链路。
 
 ## 在线自动更新
 
-`v1.2.1` 起已默认内置官方更新源地址，`v1.2.5` 起内置多镜像并发竞速与断点自动切换（`gh-proxy.org` / `v6.gh-proxy` / `EdgeOne` / `CDN` / `HK` / `gh-proxy.com` / `ghproxy.net` + `jsDelivr` 兜底），`v1.2.9` 完善锁屏指针与键盘焦点，`v1.3.0` 加入 Windows x64 Rust 核心影子会话与诊断，`v1.4.0` 接入 Rust 键鼠和实时 GPU H.264 视频，支持会话内故障回退。无需手动配置即可自动检测与高速下载更新。
-
-`https://github.com/xunqiao10/DeskLink`
-
-亦支持直接使用 `latest.json` 清单：https://raw.githubusercontent.com/xunqiao10/DeskLink/main/latest.json。
+默认更新源为 `https://github.com/xunqiao10/DeskLink`。也可使用 [latest.json](https://raw.githubusercontent.com/xunqiao10/DeskLink/main/latest.json)。更新支持镜像切换、断点续传和安装包校验。
 
 ## 锁屏远控与权限
 
-在被控电脑安装 `v1.4.0`，保留勾选“安装锁屏远控服务”并完成 Windows 管理员授权。便携版可在主界面“锁屏远控”旁点击“启用”。服务就绪后，普通权限与管理员权限客户端均可使用锁屏通道。控制模式转发键鼠，观看模式显示画面，文件模式使用文件通道。
+在被控电脑安装 DeskLink 时保留“安装锁屏远控服务”并完成 Windows 管理员授权。便携版可在主界面“锁屏远控”旁点击“启用”。服务就绪后，普通权限与管理员权限客户端均可使用锁屏通道。控制模式转发键鼠，观看模式显示画面，文件模式使用文件通道。
 
-锁屏服务运行在 LocalSystem，会在已登录会话的 Windows 安全桌面采集画面。修复后会识别当前线程已经位于目标桌面，避免重复切换造成 Win32 错误 170。锁屏画面约 8 FPS，解锁后切回普通桌面高帧率采集。
+锁屏服务运行在 LocalSystem，在已登录会话的 Windows 安全桌面采集画面。锁屏画面约 8 FPS，解锁后切回普通桌面高帧率采集。使用 Windows 账户密码时，在“登录选项”中选择钥匙图标。使用 Windows Hello PIN 时选择数字键盘图标。
 
-本版本通过 41 项 JavaScript/Windows 回归和 9 项 Rust 单元测试，安装后完整冒烟与真实 Rust 视频回环测试通过。本机 NVIDIA 硬件验证包括画质切换、丢失整帧恢复、媒体进程崩溃回退、模拟锁屏切换和旧客户端兼容。
+## 本版验证
 
-前序版本已在真实 Windows 锁屏状态验证可见指针、PIN 数字输入与密码登录框字母输入。v1.4.0 的跨两台电脑实际锁屏、息屏及 Intel/AMD 驱动场景继续参与后续现场验证。
-
-使用 Windows 账户密码时，在锁屏的“登录选项”中选择钥匙图标。使用 Windows Hello PIN 时选择数字键盘图标。
+52 项 JavaScript/Windows 回归与 11 项 Rust 测试通过。本机安装版双窗口 WebRTC 回环验证了文件落盘、真实 Unicode 输入、画质切换、丢帧恢复、媒体故障回退与模拟锁屏切换。文件剪贴板测试使用两端独立的模拟剪贴板，并另测 Windows 文件列表格式。跨两台电脑的资源管理器操作、具体第三方远控组合和不同显卡驱动仍需现场验证。
