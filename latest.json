@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.4.0/DeskLink-Setup-v1.4.0.exe",
-  "sha256": "6e3a32b5933d110293989af1a903197456bb99c8a8a5d80284c180040fac08fd",
-  "notes": "接入 Rust SendInput 和实时 DXGI/D3D11/Media Foundation 硬件 H.264 视频，支持画质帧率切换、丢帧关键帧恢复与媒体故障回退。两端升级后自动协商，兼容旧客户端。41 项回归、9 项 Rust 单元测试及安装后完整验证通过。锁屏沿用安全桌面服务，实际两机锁屏/息屏与 Intel/AMD 场景继续现场验证。"
+  "version": "1.5.0",
+  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.5.0/DeskLink-Setup-v1.5.0.exe",
+  "sha256": "ca0b6a1da7ccda0faba0fa2c3a26972e467302afc5f2d91b21b4dc9bfe990296",
+  "notes": "修复双向文件传输和嵌套远控 Unicode 输入。两端升级并启用剪贴板同步后，可在未锁屏的控制会话中使用 Ctrl+C 和 Ctrl+V 双向复制文件。新增“操作 → 输入文字”。Windows x64 安装包缩至 78.56 MiB，比 v1.4.0 小 27.5%。"
 }
