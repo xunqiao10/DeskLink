@@ -1,6 +1,7 @@
 {
-  "version": "1.6.2",
-  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.6.2/DeskLink-Setup-v1.6.2.exe",
-  "sha256": "a0e3201649d83439044c3fae6e75fe0ae1ee16c777b9f05d29db12c2f90a4c97",
-  "notes": "修复锁屏代理就绪前的首批按键丢失，确认 Winlogon 输入线程就绪后按序重放，SendInput 错误会显示且不含密码内容。视频短时拥塞时丢弃拥塞帧并恢复关键帧，避免过早回退。未验证实际双机 Winlogon 登录输入。安装包76.52 MiB，100倍目标未达到。"
+  "version": "1.6.3",
+  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.6.3/DeskLink-Setup-v1.6.3.exe",
+  "size": 80226672,
+  "sha256": "8efee2723ee67d3904ded64af705316af00b99cbd0c394a783a0d417c019148d",
+  "notes": "修复 Win+L 后远控画面停在旧桌面、显示 0 FPS 及键盘就绪状态异常。锁屏服务会等待 Windows 登录桌面就绪，重试后自动恢复画面。请将两端升级至 v1.6.3，并勾选“安装锁屏远控服务”。模拟锁屏回环已通过，真实双机密码登录待验证。"
 }
