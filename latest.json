@@ -1,6 +1,6 @@
 {
-  "version": "1.6.1",
-  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.6.1/DeskLink-Setup-v1.6.1.exe",
-  "sha256": "7076cef42b8c62485104494907ae5e81cda1e5ff2943490e23e4327e47186e5c",
-  "notes": "默认管理员运行，移除权限切换与手动提权入口。开机启动统一使用最高权限登录任务，兼容旧版更新器。安装包76.52 MiB。跨权限文件拖入最终复测及正式安装后完整冒烟待完成，详见发布说明。"
+  "version": "1.6.2",
+  "url": "https://github.com/xunqiao10/DeskLink/releases/download/v1.6.2/DeskLink-Setup-v1.6.2.exe",
+  "sha256": "a0e3201649d83439044c3fae6e75fe0ae1ee16c777b9f05d29db12c2f90a4c97",
+  "notes": "修复锁屏代理就绪前的首批按键丢失，确认 Winlogon 输入线程就绪后按序重放，SendInput 错误会显示且不含密码内容。视频短时拥塞时丢弃拥塞帧并恢复关键帧，避免过早回退。未验证实际双机 Winlogon 登录输入。安装包76.52 MiB，100倍目标未达到。"
 }
